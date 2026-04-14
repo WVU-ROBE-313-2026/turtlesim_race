@@ -1,0 +1,37 @@
+# ROS 2 / colcon build artifacts
+build/
+install/
+log/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+*.egg
+
+# Emacs temporary files (very useful for you)
+*~
+.#*
+*.#*
+\#*\#
+.#*#
+
+# VS Code / other common editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# ROS 2 specific ignore files
+COLCON_IGNORE
+AMENT_IGNORE
+
+# Miscellaneous temp files
+*.tmp
+*.bak
